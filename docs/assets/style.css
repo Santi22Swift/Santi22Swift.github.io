@@ -1,0 +1,248 @@
+/* Colores principales */
+:root {
+    --background: #100d18;
+    --surface: #191423;
+    --primary: #a78bfa;
+    --secondary: #7c3aed;
+    --text: #f1edf7;
+    --muted: #a9a2b7;
+    --border: #30243f;
+}
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary);
+}
+
+/* Navegación */
+header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 5%;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--primary);
+}
+
+/* Secciones */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+section {
+    padding: 50px 0;
+}
+
+section h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+section p {
+    color: var(--muted);
+}
+
+/* Presentación */
+.hero {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.hero-icon {
+    background-color: #251a38;
+    color: var(--primary);
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 60px);
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero h2 {
+    color: var(--text);
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+.hero p {
+    max-width: 550px;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 12px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #6d28d9;
+}
+
+/* Tecnologías */
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.technologies span {
+    background-color: #21182f;
+    color: var(--primary);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+/* Proyectos y certificaciones */
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.card-icon {
+    font-size: 30px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* Contacto */
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.social-links a:hover {
+    border-color: var(--primary);
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    section {
+        padding: 35px 0;
+    }
+
+    .hero {
+        min-height: 60vh;
+    }
+}

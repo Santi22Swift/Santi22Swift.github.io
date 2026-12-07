@@ -176,6 +176,7 @@ section p {
     border-radius: 12px;
     padding: 24px;
     transition: transform 0.3s, border-color 0.3s;
+    margin: 5px 0;
 }
 
 .card:hover {
